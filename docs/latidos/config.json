@@ -1,0 +1,16 @@
+{
+ "titulo": "CardioRitmo Wearable · latidos",
+ "umbral": 0.5,
+ "latidos": "latidos.json",
+ "parametros": 1193,
+ "modelos": [
+  {
+   "nombre": "Intento 37 · float32",
+   "archivo": "latidos_float32.onnx"
+  },
+  {
+   "nombre": "Intento 37 · INT8 estática",
+   "archivo": "latidos_int8.onnx"
+  }
+ ]
+}

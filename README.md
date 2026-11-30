@@ -8,7 +8,7 @@ Examen del Parcial III de IN1042 (Aprendizaje Automático III). Equipo 7.
 
 **Quién hizo qué:**
 - **Santiago Romo Rubio:** Problemas 1 y 2: Optuna, ONNX e INT8, la página, Q-learning y SARSA, y las respuestas.
-- **Edgar Ivan Galvez Ortega:** (pendiente)
+- **Edgar Ivan Galvez Ortega:** revisión de la entrega con el cuaderno [`verificacion/verificacion.ipynb`](verificacion/verificacion.ipynb), que repite de forma independiente la revisión automática del enunciado: corre los ONNX entregados con la prueba, evalúa las tablas Q con `evaluar_cliente`, comprueba los nombres de archivos y columnas, el estudio de Optuna, los archivos de la página y que la página publicada responda.
 
 **URL de la página:** https://santrr.github.io/aa3-examen-p3-equipo-7/latidos/
 

@@ -8,7 +8,7 @@ Examen del Parcial III de IN1042 (Aprendizaje Automático III). Equipo 7.
 
 **Quién hizo qué:**
 - **Santiago Romo Rubio:** Problemas 1 y 2: Optuna, ONNX e INT8, la página, Q-learning y SARSA, y las respuestas.
-- **Edgar Ivan Galvez Ortega:** revisión de la entrega con el cuaderno [`verificacion/verificacion.ipynb`](verificacion/verificacion.ipynb), que repite de forma independiente la revisión automática del enunciado: corre los ONNX entregados con la prueba, evalúa las tablas Q con `evaluar_cliente`, comprueba los nombres de archivos y columnas, el estudio de Optuna, los archivos de la página y que la página publicada responda.
+- **Edgar Ivan Galvez Ortega:** revisión de la entrega con el cuaderno [`verificacion/verificacion.ipynb`](verificacion/verificacion.ipynb), que repite de forma independiente la revisión automática del enunciado: corre los ONNX entregados con la prueba, evalúa las tablas Q con `evaluar_cliente`, comprueba los nombres de archivos y columnas, el estudio de Optuna, los archivos de la página y que la página publicada responda. También probó la página en un iPhone con datos móviles (5G, sin wifi): las dos versiones cargan y, con los 200 latidos incluidos, dan 95.3 % de sensibilidad y 99.1 % de especificidad, lo mismo que reporta el cuaderno (capturas [1](verificacion/celular_1_modelo.png), [2](verificacion/celular_2_float32.png), [3](verificacion/celular_3_ambas.png)).
 
 **URL de la página:** https://santrr.github.io/aa3-examen-p3-equipo-7/latidos/
 
